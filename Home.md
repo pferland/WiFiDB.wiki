@@ -1,1 +1,1 @@
-Welcome to the Vistumbler wiki!
+Welcome to the WiFiDB wiki!
