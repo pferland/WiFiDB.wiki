@@ -38,12 +38,15 @@ All exports are Google Earth KML or KMZ files. That is defined by the **xml** pa
 
 ## Developer Documentation
 
-###File path: /api/announc.php
+###File path: /api/export.php
 
 ### Description
 
-There really isn't much to this API call. It calls the dbcore::GetAnnouncement() method and sends the return to the api::Output() method. The GetAnnouncement() method only gets the latest announcement from the database.
+The NetLink functions just really generate a google earth network link back to the export api page to get the data. We have found that Google Earth works much much better when it has to load many small files vs loading one very large file.
+
+Still working on the view layers in Google Earth to improve the performance with huge amounts of points.
 
 ### Classes used
 
-dbcore->GetLatestAnnoucement() is the only function used.
+* dbcore->createKML
+* dbcore->sql
