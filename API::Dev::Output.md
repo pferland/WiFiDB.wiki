@@ -1,0 +1,1 @@
+API::Output() supports three types of formats, xml, json, and [recursive_raw]().
