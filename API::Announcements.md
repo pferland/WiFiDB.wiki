@@ -4,7 +4,7 @@
 
 ### Parameters:
 
-* [POST or GET] (string) output: Supported are json, xml, or raw. Default is json. (See api::Output for more info)
+* POST or GET (string) output: Supported are json, xml, or raw. Default is json. (See api::Output for more info)
 
 ### Description
 The announcement API page is used to grab the latest announcement that is set in WiFiDB. On the browser pages this is seen as a banner along the top of the pages. The API can be used for clients that connect to WiFiDB to show maintenance windows or other information.
