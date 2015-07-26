@@ -1,1 +1,1 @@
-API::Output() supports three types of formats, xml, json, and [recursive_raw]().
+API::Output() supports three types of formats, xml, json, and [recursive_raw](https://github.com/pferland/WiFiDB/wiki/API::Dev::Recursive_Raw).
