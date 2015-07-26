@@ -2,7 +2,7 @@
 
 * [Announcements](https://github.com/pferland/WiFiDB/wiki/API::Announcements)
 * [ATOM RSS Feed](https://github.com/pferland/WiFiDB/wiki/API::ATOM-RSS-Feed)
-* [Exports](https://github.com/pferland/WiFiDB/wiki/API::Exports)
+* [Export](https://github.com/pferland/WiFiDB/wiki/API::Export)
 * GeoNames
 * Imports
 * Search
