@@ -1,7 +1,11 @@
+Basic header crap.
 <pre>
 [last_edit]
 lastedit = 10-Feb-2014
+</pre>
 
+Settings to where the tools folder is, the path for the smarty libs, where WiFiDB is isntalled, its URL and ports.
+<pre>
 [General Settings]
 wifidb_tools         = /opt/wifidb/tools/
 wifidb_install       = /var/www/wifidb/
@@ -22,7 +26,10 @@ GeoNamesLoopGiveUp   = 5000
 reserved_users       = WiFiDB::wifidb:Recovery:root:system
 timeout        = 31536000
 #;(86400 [seconds in a day] * 365 [days in a year])
+</pre>
 
+Daemon Information for Apache side.
+<pre>
 [daemon_info]
 daemon         = 1
 log_level      = 0
