@@ -24,5 +24,5 @@ Uses the SQL object to gather data from the tables for user imports. Then feeds 
 
 ### Classes used
 
-dbcore->sql
-FeedWriter
+* dbcore->sql
+* FeedWriter
