@@ -20,3 +20,7 @@ The announcement API page is used to grab the latest announcement that is set in
 ### Description
 
 There really isn't much to this API call. It calls the dbcore::GetAnnouncement() method and sends the return to the api::Output() method. The GetAnnouncement() method only gets the latest announcement from the database.
+
+### Classes used
+
+dbcore->GetLatestAnnoucement() is the only function used.
