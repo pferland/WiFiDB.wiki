@@ -6,6 +6,7 @@
 * POST or GET (int) **all** : Show both old and new access points. by default only new APs are shown.
 * POST or GET (int) **new_icons** : Use new or old style icons. By default old is used.
 * POST or GET (int) **labeled** : Put Labels with the SSID of the AP under its icon.
+* POST or GET (int) **signalPlotType** : The Different types of Signal Plotting; 1=Points, 2=Signal Line, 3=3D Signal Plot, 4=Both Signal Line and 3D Plot.
 * POST or GET (int) **id** : ID of the AP to be exported. Used with **exp_ap**
 * POST or GET (int) **row** : ID of the user import list to be exported. Used with **exp_list**
 * POST or GET (string) **username** : The Username of all lists to export. Used with **exp_user_all** and **exp_user_netlink**
